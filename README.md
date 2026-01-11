@@ -36,8 +36,8 @@
 
 Проект представляет собой статичную страницу, выполненную по макету. Работа демонстрирует хорошую структуру HTML, корректную семантику, чистое форматирование и грамотные стили.
 
-- 🔗 [Посмотреть на GitHub Pages](https://yury0310.github.io/momentum/)
-- 📁 [Исходный код](https://github.com/Yury0310/momentum)
+- 🔗 [Посмотреть на GitHub Pages](https://yury0310.github.io/ono-tebe-nado-fd/)
+- 📁 [Исходный код](https://github.com/Yury0310/ono-tebe-nado-fd)
 
 ---
 ## 🎨 Визуальные паттерны
