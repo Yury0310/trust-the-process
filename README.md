@@ -42,7 +42,7 @@
 ---
 ## 🎨 Визуальные паттерны
 
-- 📌 pricingBuilt — [Посмотреть на GitHub Pages](https://yury0310.github.io/pricingBuilt/)]
+- 📌 pricingBuilt — [Посмотреть на GitHub Pages](https://yury0310.github.io/pricingBuilt/)
 - 📌 cssBayan (Accordion without using JS) — [Посмотреть на GitHub Pages](https://yury0310.github.io/cssBayan/cssBayan/index.html)
 
 ---
@@ -56,4 +56,4 @@
 Если хотите обсудить проект или предложить сотрудничество — пишите!
 
 - Email: ostap4uk41@gmail.com
-- Telegram: [yurauba_03]((https://t.me/yurauba_03)
+- Telegram: [yurauba_03](https://t.me/yurauba_03)
